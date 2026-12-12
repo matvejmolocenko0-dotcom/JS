@@ -1,0 +1,48 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100e18"><title>CodeSpace Academy — JavaScript</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><div class="shell"><aside class="sidebar"><a class="brand" href="#" data-page="dashboard"><b class="logo">JS</b><span><strong>code<span>space</span></strong><small>ACADEMY</small></span></a><label>РАБОЧЕЕ ПРОСТРАНСТВО</label><nav><button class="nav active" data-page="dashboard">⌂　Обзор</button><button class="nav" data-page="courses">▦　Мои модули <i>10</i></button><button class="nav" data-page="playground">⌘　Песочница</button><button class="nav" data-page="reference">▤　Справочник</button></nav><div class="side-bottom"><div class="quote"><b>✦ Маленькие шаги — большие проекты</b><p>Практикуйся, экспериментируй и следи за своим ростом.</p></div><div class="user"><b>JS</b><span>Мой профиль<small>Будущий разработчик</small></span></div></div></aside><main><header><span>ТВОЯ ПЛАТФОРМА　/　<b id="crumb">ОБЗОР</b></span><span class="save">● Прогресс сохраняется</span></header>
+<section class="page active" id="dashboard"><div class="hero"><div><small>✦ ТВОЯ IT-СТУДИЯ</small><h1>Привет, разработчик!<br><em>Время писать код.</em></h1><p>Осваивай JavaScript на практике: проходи модули, экспериментируй в редакторе и собирай свои первые проекты.</p><button class="primary" id="resume">Продолжить обучение　→</button></div><div class="art"><div class="floating">const future = 'yours';</div><div class="window"><div class="dots">●　●　● <span>app.js</span></div><pre><i>01</i> <b>const</b> you = {
+<i>02</i>   skill: <u>'JavaScript'</u>,
+<i>03</i>   level: <u>'Growing'</u>
+<i>04</i> };
+<i>05</i> you.learn(); <strong>▍</strong></pre></div><div class="floating second">console.log('Hello!')</div></div></div><div class="heading"><div><small>ТВОИ РЕЗУЛЬТАТЫ</small><h2>Учебная статистика</h2></div></div><div class="stats"><article><span>▦</span><small>ПРОЙДЕНО МОДУЛЕЙ</small><b id="sModules">0 <i>/ 10</i></b><div class="bar"><i id="sBar"></i></div></article><article><span>◷</span><small>ТЕСТЫ ЗАВЕРШЕНЫ</small><b id="sTests">0 <i>/ 10</i></b><p>10 вопросов в каждом модуле</p></article><article><span>✧</span><small>ЗАРАБОТАНО БАЛЛОВ</small><b id="sPoints">0</b><p>За правильные ответы</p></article><article><span>↗</span><small>ОБЩИЙ ПРОГРЕСС</small><b id="sPercent">0%</b><p>Твой путь к мастерству</p></article></div><div class="columns"><div><div class="heading"><div><small>ПРОГРАММА</small><h2>Продолжи обучение</h2></div><button class="link" data-page="courses">Все модули →</button></div><div id="preview" class="preview"></div></div><div><div class="route"><small>ТВОЙ МАРШРУТ</small><h2>От новичка<br>до уверенного JS</h2><div class="route-row"><div class="ring" id="ring"><b id="ringText">0%</b></div><strong id="routeDone">0 из 10<small>модулей завершено</small></strong></div><p>Каждый пройденный модуль приближает тебя к созданию настоящих проектов.</p></div><div class="tip">💡 <span><b>Совет дня</b><small>Не просто читай примеры — меняй значения, запускай код и смотри, что произойдёт.</small></span></div></div></div></section>
+<section class="page" id="courses"><div class="intro"><small>ОБУЧЕНИЕ / 10 МОДУЛЕЙ</small><h1>Твоя программа <em>обучения</em></h1><p>От первого console.log до асинхронного JavaScript. Выбирай модуль и двигайся в своём темпе.</p></div><div class="filters"><div><button class="filter active" data-level="Все">Все уровни</button><button class="filter" data-level="Начальный">Начальный</button><button class="filter" data-level="Средний">Средний</button><button class="filter" data-level="Продвинутый">Продвинутый</button></div><small id="courseCount">10 модулей</small></div><div id="courseGrid" class="course-grid"></div></section>
+<section class="page" id="lesson"><button class="back" data-page="courses">← Назад к модулям</button><div class="lesson-head"><div><small id="lessonNum">МОДУЛЬ 01</small><h1 id="lessonTitle"></h1><p id="lessonDesc"></p><div class="meta"><span id="lessonLevel"></span><span id="lessonTime"></span><span>▣ Теория + практика</span></div></div><b id="bigNum">01</b></div><div class="lesson-layout"><div class="lesson-panel"><div class="tabs"><button class="tab active" data-tab="theory">✦ Теория</button><button class="tab" data-tab="example">⌘ Пример кода</button><button class="tab" data-tab="practice">⚒ Практика</button><button class="tab" data-tab="quiz">✓ Тест <i>10</i></button></div><div id="lessonBody" class="lesson-body"></div></div><aside class="lesson-side"><div><small>ТВОЙ ПРОГРЕСС</small><b id="lessonStatus">Не начато</b><div class="bar"><i id="lessonBar"></i></div><p>Пройди тест, чтобы завершить модуль и получить баллы.</p></div><div><small>В ЭТОМ МОДУЛЕ</small><p>✓ Понятная теория<br>✓ Примеры с кодом<br>✓ Практическое задание<br>✓ 10 вопросов для проверки</p></div></aside></div><div class="lesson-foot"><button class="ghost" id="prev">← Предыдущий</button><button class="primary" id="next">Следующий модуль →</button></div></section>
+<section class="page" id="playground"><div class="intro"><small>ПРАКТИЧЕСКАЯ ЛАБОРАТОРИЯ</small><h1>Пиши. Запускай. <em>Проверяй.</em></h1><p>Экспериментируй с JavaScript прямо в браузере. Напиши код и нажми «Запустить».</p></div><div class="play"><div class="editor"><div class="editor-head">●　script.js <button id="reset">↺ Сбросить</button></div><textarea id="code" spellcheck="false">const name = 'Разработчик';
+const result = 7 * 6;
+
+console.log('Привет, ' + name + '!');
+console.log('Ответ:', result);</textarea><div class="editor-foot"><small>JavaScript · ES2022</small><button class="primary" id="run">▶ Запустить код</button></div></div><div class="console"><div class="editor-head">●　КОНСОЛЬ <button id="clear">Очистить</button></div><pre id="output">Здесь появится результат выполнения кода…</pre><small id="runStatus">Ожидание запуска</small></div></div><p class="notice">✦ Код запускается в отдельном изолированном Worker с ограничением времени. Не вставляй незнакомый код.</p></section>
+<section class="page" id="reference"><div class="intro"><small>БИБЛИОТЕКА РАЗРАБОТЧИКА</small><h1>JavaScript <em>справочник</em></h1><p>Быстрый поиск по ключевым словам, методам и конструкциям языка.</p></div><input id="search" class="search" placeholder="⌕　Найти команду, метод или понятие…"><div class="filters refFilters"><button class="filter active" data-cat="Все">Все</button><button class="filter" data-cat="Основы">Основы</button><button class="filter" data-cat="Типы">Типы</button><button class="filter" data-cat="Массивы">Массивы</button><button class="filter" data-cat="DOM">DOM</button><button class="filter" data-cat="Асинхронность">Асинхронность</button><button class="filter" data-cat="Данные">Данные</button><button class="filter" data-cat="Браузер">Браузер</button></div><div id="refs" class="refs"></div><p id="empty" hidden>Ничего не найдено. Попробуй другой запрос.</p></section><footer><b>JS ACADEMY</b><span>Учись создавать. Создавай будущее.</span><span>Прогресс хранится в этом браузере.</span></footer></main></div>
+<!-- CodeSpace AI mentor -->
+<button class="ai-launcher" id="aiLauncher" type="button" aria-label="Открыть ИИ-наставника">
+  <span class="ai-launcher-icon">✦</span><span>ИИ-наставник</span><span class="ai-online-dot"></span>
+</button>
+<section class="ai-panel" id="aiPanel" aria-label="ИИ-наставник" aria-hidden="true">
+  <header class="ai-header">
+    <div class="ai-brand">
+      <div class="ai-avatar">✦</div>
+      <div><strong>CodeSpace AI</strong><small>Наставник по JavaScript</small></div>
+    </div>
+    <div class="ai-head-actions">
+      <button id="aiClear" type="button" title="Очистить диалог" aria-label="Очистить диалог">↺</button>
+      <button id="aiClose" type="button" title="Закрыть" aria-label="Закрыть">×</button>
+    </div>
+  </header>
+  <div class="ai-context" id="aiContext">Объясню тему, проверю код и помогу найти ошибку.</div>
+  <div class="ai-messages" id="aiMessages" aria-live="polite">
+    <div class="ai-message assistant"><div class="ai-message-label">CodeSpace AI</div>Привет! Я помогу тебе разобраться в JavaScript. Можешь задать вопрос или попросить проверить код. ✨</div>
+  </div>
+  <div class="ai-quick" id="aiQuick">
+    <button type="button" data-ai-prompt="Объясни мне простыми словами, что такое переменные в JavaScript.">Объясни тему</button>
+    <button type="button" data-ai-prompt="Дай мне небольшое практическое задание по JavaScript для моего уровня и проверь мой ответ.">Дай задание</button>
+  </div>
+  <form class="ai-compose" id="aiForm">
+    <textarea id="aiInput" rows="2" maxlength="4000" placeholder="Напиши вопрос наставнику…" aria-label="Сообщение наставнику"></textarea>
+    <div class="ai-compose-bottom">
+      <button class="ai-code-button" id="aiAttachCode" type="button" title="Добавить код из песочницы">＋ Код из песочницы</button>
+      <button class="ai-send" id="aiSend" type="submit" aria-label="Отправить">➤</button>
+    </div>
+  </form>
+  <div class="ai-footnote">Ответы ИИ могут содержать ошибки. Проверяй код в песочнице.</div>
+</section>
+
+<div id="toast"></div></body></html>
